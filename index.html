@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>TECHDAY – Workshop-Anmeldung</title>
+ <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+ <header>
+ <h1>Admin Fohrum</h1>
+ <p>Temporaere Website fuer Projekt ?</p>
+ </header>
+ <main>
+ <h2>Deine Anmeldung</h2>
+ <p>Fülle das Formular aus.</p>
+    <form>
+        <fieldset>
+            <legend>LOGIN</legend>
+            <div class="namen">
+                <div class="feld">
+                    <label for="vorname">Nutzer Name *</label>
+                    <input type="text" id="vorname" name="vorname" required>
+                </div>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Verifikation</legend>
+        
+                    <p class="radio-frage">Lieblings Zahl*</p>
+                    <div class="radio-gruppe">
+                        <label class="radio-option">
+                        <input type="radio" name="erfahrung" value="ja" required> 0
+                        </label>
+                        <label class="radio-option">
+                        <input type="radio" name="erfahrung" value="nein" required> 3
+                        </label>
+                        <label class="radio-option">
+                        <input type="radio" name="erfahrung" value="nein" required> 4
+                        </label>
+                        <label class="radio-option">
+                        <input type="radio" name="erfahrung" value="nein" required> 6
+                        </label>
+                    </div>
+                   
+        </fieldset>
+
+        <fieldset>
+            <legend>Fohrum Division</legend>
+                <label class="checkbox-feld">
+                    <input type="checkbox" name="teilnahme" required> Ich Akzeptiere dass ich fuer kein Leaks oder sonstige Probleme Sorge. *
+                </label>
+                <p class="hinweis">
+                * Pflichtfeld.
+                </p>
+           </fieldset>
+
+           <div class="buttons">
+            <button type="submit">Anmeldung prüfen</button>
+            <button type="reset">Eingaben löschen</button>
+           </div>
+           
+
+
+    </form>
+ </main>
+</body>
+</html>

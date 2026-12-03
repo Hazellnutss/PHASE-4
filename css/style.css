@@ -1,0 +1,45 @@
+body{
+    font-weight: bold;
+    background: #232323;
+    color: lime;
+    margin: 0;
+    text-align: center;
+    font-size: 32px;
+
+}
+
+header{
+    background: black;
+    color: white;
+    padding: 24px 5%;
+    
+}
+
+main{
+    padding: 28px 5%;
+
+}
+
+form{
+    max-width: 900px;
+    margin: 30px 0;
+
+}
+
+fieldset{
+    background: black;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 25px;
+
+}
+
+legend{
+    font-weight: bold;
+    background: black;
+    color: #173d79;
+    border-radius: 5px;
+    padding: 5px 10px;
+
+}
