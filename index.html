@@ -5,65 +5,121 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>TECHDAY – Workshop-Anmeldung</title>
  <link rel="stylesheet" href="css/style.css">
+
+<style>
+    label {
+  display: block;
+}
+
+input[type="submit"],
+label {
+  margin-top: 1rem;
+}
+
+/* Colour tokens — override to re-skin the effect:
+   --ink    main text colour (defaults to currentColor)
+   --ink-2  primary accent   --ink-3  secondary accent */
+:root { --ink: currentColor; --ink-2: #FF4FD8; --ink-3: #95ff4f; }
+
+/* 35 Blueprint — technical outline letters over a moving drafting grid */
+.fx-blueprint {
+  font: 600 28px/1.15 "JetBrains Mono", monospace;
+  letter-spacing: .1em;
+  color: transparent;
+  padding: .28em .45em;
+  -webkit-text-stroke: 1px color-mix(in srgb, var(--ink-3) 80%, var(--ink));
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--ink-3) 22%, transparent) 1px, transparent 1px),
+    linear-gradient(0deg, color-mix(in srgb, var(--ink-3) 18%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--ink-3) 42%, transparent), transparent 35% 65%, color-mix(in srgb, var(--ink-3) 42%, transparent));
+  background-size: 12px 12px, 12px 12px, 240% 100%;
+  background-position: 0 0, 0 0, 100% 0;
+  border: 1px solid color-mix(in srgb, var(--ink-3) 42%, transparent);
+  box-shadow: inset 0 0 18px color-mix(in srgb, var(--ink-3) 18%, transparent);
+  animation: fx-blueprint 4s linear infinite;
+}
+@keyframes fx-blueprint {
+  to { background-position: 24px 0, 0 24px, -100% 0; }
+}
+
+h2{
+    padding: 30px;
+}
+
+/* 20 Phosphor — CRT terminal: green glow, rolling scanlines, tube flicker */
+.fx-crt {
+  position: relative;
+  font: 600 26px/1.2 "JetBrains Mono", monospace;
+  letter-spacing: .1em;
+  padding: .3em .5em;
+  color: #4dff88;
+  text-shadow: 0 0 7px rgba(77, 255, 136, .8);
+  background: rgba(20, 60, 35, .18);
+  border-radius: 4px;
+  animation: fx-crt-flicker 3.4s steps(1) infinite;
+}
+.fx-crt::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: repeating-linear-gradient(0deg,
+      transparent 0 2px,
+      rgba(0, 0, 0, .38) 2px 4px);
+  animation: fx-crt-roll 6s linear infinite;
+}
+@keyframes fx-crt-flicker {
+  0%, 6%, 100% { opacity: 1; }
+  3%   { opacity: .82; }
+  4.5% { opacity: .95; transform: translateY(1px); }
+  70%  { opacity: .9; }
+  71%  { opacity: 1; transform: none; }
+}
+@keyframes fx-crt-roll {
+  to { background-position: 0 48px; }
+}
+
+</style>
+
 </head>
+
 <body>
- <header>
- <h1>Admin Fohrum</h1>
- <p>Temporaere Website fuer Projekt ?</p>
- </header>
- <main>
- <h2>Deine Anmeldung</h2>
- <p>Fülle das Formular aus.</p>
-    <form>
-        <fieldset>
-            <legend>LOGIN</legend>
-            <div class="namen">
-                <div class="feld">
-                    <label for="vorname">Nutzer Name *</label>
-                    <input type="text" id="vorname" name="vorname" required>
-                </div>
 
-        </fieldset>
+<div class="fx-crt"></div>    
+ <div class="fx-blueprint">DRAFT
 
-        <fieldset>
-            <legend>Verifikation</legend>
+  <header>
+   <h1>Admin Fohrum</h1>
+   <p>Temporaere Website fuer Projekt ?</p>
+   </header>
+   <main>
+   <h2>Deine Anmeldung</h2>
+   <p>NUTZER "4" ANMELDUNG ABGELAUFEN</p>
+
+
+  <fieldset>
+     <legend>LOGIN</legend> 
+     <div class="fx-crt">
+      <p>   Passwort Eingeben: <input id='password' type='text'  /></p>
+      <a href="seiten/fohrum/fohrumhaupt.html" onclick="javascript:return validatePass()">Passwort Eingeben</a>
+      <script>
+       function validatePass(){
+       if(document.getElementById('password').value == 'V13R'){
+        return true;
         
-                    <p class="radio-frage">Lieblings Zahl*</p>
-                    <div class="radio-gruppe">
-                        <label class="radio-option">
-                        <input type="radio" name="erfahrung" value="ja" required> 0
-                        </label>
-                        <label class="radio-option">
-                        <input type="radio" name="erfahrung" value="nein" required> 3
-                        </label>
-                        <label class="radio-option">
-                        <input type="radio" name="erfahrung" value="nein" required> 4
-                        </label>
-                        <label class="radio-option">
-                        <input type="radio" name="erfahrung" value="nein" required> 6
-                        </label>
-                    </div>
-                   
-        </fieldset>
+       }else{
+        alert('Falsches Passwort fuer Nutzer "4"');
+        return false;
+       }
+  }
+  </script>
+  </div>
+  </fieldset>
+ <h2>NICHT BEIM ADMIN BESCHWEREN ALTE ACCOUNTS KOENNEN NICHT MEHR TrAnSFERIERT WERDEN</h2>
+ <p>VORHERIGE FOHRUM ACCOUNTS BLEIBEN</p>
 
-        <fieldset>
-            <legend>Fohrum Division</legend>
-                <label class="checkbox-feld">
-                    <input type="checkbox" name="teilnahme" required> Ich Akzeptiere dass ich fuer kein Leaks oder sonstige Probleme Sorge. *
-                </label>
-                <p class="hinweis">
-                * Pflichtfeld.
-                </p>
-           </fieldset>
-
-           <div class="buttons">
-            <button type="submit">Anmeldung prüfen</button>
-            <button type="reset">Eingaben löschen</button>
-           </div>
-           
-
-
-    </form>
- </main>
+ </div>
+</div>
 </body>
 </html>
