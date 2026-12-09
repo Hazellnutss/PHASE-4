@@ -1,0 +1,69 @@
+h1{
+    background-image: url(../shop/epstein.png);
+    padding: 100px;
+    max-width: 200px;
+    color: white;
+    
+}
+
+h2{
+    
+    padding: 1px;
+    max-width: 200px;
+    color: black;
+    
+}
+
+fieldset{
+    border: none;
+    border-bottom: solid white;
+    background-color: aliceblue;
+    margin: 0 auto; ;
+}
+
+
+
+
+body{
+    background-color: bisque;
+}
+
+img{
+    max-width: 300px;
+}
+
+.category{
+    background-color: aliceblue;
+    max-width: 400px;
+}
+
+p{
+    font-size: 22px;
+    font-weight: bold;
+    color: green;
+}
+
+
+a{
+    color: orange;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+
+/* Three image containers (use 25% for four, and 50% for two, etc) */
+.column {
+  float: left;
+  width: 33.33%;
+  padding: 5px;
+  background-color: aliceblue;
+    max-width: 400px;
+    margin-left: 50px;
+}
+
+/* Clear floats after image containers */
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
