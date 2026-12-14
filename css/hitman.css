@@ -1,0 +1,42 @@
+body{
+    background-color: black;
+    color: blue;
+    text-align: center;
+    background-image: url(../hitman/gunsbck.jpg);
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+a{
+    box-decoration-break: none;
+    color: orange;
+
+}
+
+h1{
+    font-size: 52px;
+
+}
+
+h2{
+    font-size: 32px;
+
+}
+
+fieldset{
+    text-align: left;
+    border: solid dotted #ffa500;
+    font-size: 22px;
+    background-color: #232323;
+    margin-bottom: 50px;
+    
+}
+
+#intro{
+    text-align: center;
+}
+
+img{
+    max-width: 200px;
+    max-height: 200px;
+}

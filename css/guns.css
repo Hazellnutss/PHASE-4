@@ -1,0 +1,63 @@
+header{
+    background-color: red;
+    color: yellow;
+    border-bottom: solid white;
+    text-align: center;
+    font-size: 72px;
+    padding-top: 1px;
+    margin: 0 auto;
+   
+    
+}
+
+body{
+    background-color: bisque;
+    color: rgb(255, 106, 0);
+}
+
+#logo{
+    max-width: 400px;
+}
+
+nav{
+    text-align: center;
+    background-color: antiquewhite;
+    font-size: 32px;
+    text-decoration: none;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    color: red;
+}
+
+p{
+    font-size: bold;
+    font-family: sans-serif;
+    color: brown;
+    font-size: 42px;
+}
+
+a{
+    font-size: 42px;
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+
+fieldset{
+    background-color: rgb(255, 206, 146);
+    border: 2px;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+.info{
+    background-color: brown;
+    color: bisque;
+    font-size: 32px;
+    text-align: left;
+    padding: 25px 25px 25px 25px;
+    border-radius: 2px;
+}
