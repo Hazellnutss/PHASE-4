@@ -745,7 +745,7 @@ a::after {
 }
 
 header h2::before {
-  content: "— NO SIGNAL —";
+ 
   font-style: normal;
   text-align: center;
   position: absolute;
@@ -789,6 +789,10 @@ header h2::before {
   100% {
     background-position: 5px 5px, 10px 10px;
   }
+}
+
+img{
+  max-width: 400px;
 }
 
 @media only screen and (max-width: 989px) {
